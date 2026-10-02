@@ -9,7 +9,7 @@ redirect_from:
 
 I am a Research Assistant at [Fulbright University Vietnam](https://fulbright.edu.vn/) under the guidance of [Prof. Quan Nguyen](https://krisnguyen135.github.io/), where we are working on active search for ecology discovery. 
 
-I obtained my B.Sc. in Computer Science from [Gettysburg College](https://www.gettysburg.edu/), I was closely advised by [Prof. Todd Neller](https://cs.gettysburg.edu/~tneller/).
+I obtained my B.Sc. in Computer Science from [Gettysburg College](https://www.gettysburg.edu/), where I was closely advised by [Prof. Todd Neller](https://cs.gettysburg.edu/~tneller/).
 
 My CV, last updated in September 2026, can be found [here](https://ptp0411.github.io/files/cv.pdf).
 
