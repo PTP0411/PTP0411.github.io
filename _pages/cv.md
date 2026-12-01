@@ -18,8 +18,17 @@ Work experience
 * __Aug 2026 - Present: Research Assistant__
   * Fulbright University Vietnam, AI Institute
   * Supervisor: Dr. Quan Nguyen
-  * Joined a newly funded, 12-month AI Institute project coupling active search with online representation adaptation to improve rare-species discovery in ecological image collections
-  * Support experiments, dataset expansion (including LILA BC), and development of the final end-to-end system, spanning codebase setup, baseline reproduction, representation-adaptation implementation, benchmarking, and manuscript preparation
+    * Developing an adaptive active search framework for  rare-species discovery in large-scale ecological image
+    collections using pretrained computer vision models such as SpeciesNet.
+    * Implementing and evaluating representation adaptation techniques, including metric learning, lightweight
+    projection layers, and fine-tuning, using sequentially acquired labels.
+    * Integrating adaptive representations with active search algorithms to improve target discovery under limited expert-labeling budgets.
+    * Conducting experiments on ecological image datasets, comparing adaptive approaches against fixed-embedding
+    and random-sampling baselines.
+    * Analyzing experimental results, conducting ablation studies, and contributing to research manuscripts and
+    open-source software development.
+
+
 
 * __Jun 2023 - Feb 2026: Undergraduate Researcher__
   * Gettysburg College
